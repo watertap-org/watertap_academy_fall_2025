@@ -46,9 +46,9 @@ For convenience, the complete Fall 2025 Academy materials are also available as 
 
 **[⬇️ Download the WaterTAP Academy Fall 2025 Materials](https://github.com/watertap-org/watertap_academy_fall_2025/releases/download/1.0.0/WaterTAP.Academy.Fall.2025.zip)**
 
-Lecture recordings can also be accessed through a playlist on the **[NAWI YouTube Channel](PLAYLIST_LINK)**.
+Lecture recordings are expected to be available through a playlist on the **NAWI YouTube Channel.**.
 
-For a citable, archived version of the course materials, see the corresponding **[Zenodo submission](ZENODO_LINK_HERE)**.
+For a citable, archived version of the course materials, see the corresponding **[Zenodo submission](https://doi.org/10.5281/zenodo.24200076)**.
 
 
 ## How to Contact Us
